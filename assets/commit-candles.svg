@@ -6,61 +6,64 @@
 <line x1="56" x2="892" y1="115.0" y2="115.0" stroke="#21262d"/><text x="48" y="119.0" font-size="10" fill="#7d8590" text-anchor="end">556</text>
 <line x1="56" x2="892" y1="66.0" y2="66.0" stroke="#21262d"/><text x="48" y="70.0" font-size="10" fill="#7d8590" text-anchor="end">741</text>
 <text x="56" y="32" font-size="16" font-weight="700" fill="#e6edf3">SARTHAKK-1126 · COMMITS/7D</text>
-<text x="396" y="32" font-size="16" fill="#3fb950">594  ▲ +489 w/w</text>
-<text x="892" y="32" font-size="11" fill="#7d8590" text-anchor="end">WEEKLY · SINCE FIRST COMMIT · 17 WEEKS</text>
-<line x1="80.6" x2="80.6" y1="166.5" y2="261.2" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="67.6" y="166.5" width="26.0" height="94.7" fill="#3fb950"><title>week of 2026-08-28: open 3, close 361, high 361, low 3, total 361</title></rect>
-<rect x="67.6" y="297.7" width="26.0" height="24.3" fill="#3fb950" opacity="0.35"/>
-<line x1="129.8" x2="129.8" y1="156.2" y2="204.9" stroke="#f85149" stroke-width="1.5"/>
-<rect x="116.8" y="156.2" width="26.0" height="48.7" fill="#f85149"><title>week of 2026-09-04: open 400, close 216, high 400, low 216, total 216</title></rect>
-<rect x="116.8" y="307.5" width="26.0" height="14.5" fill="#f85149" opacity="0.35"/>
-<line x1="178.9" x2="178.9" y1="215.7" y2="258.6" stroke="#f85149" stroke-width="1.5"/>
-<rect x="165.9" y="215.7" width="26.0" height="42.6" fill="#f85149"><title>week of 2026-09-11: open 175, close 14, high 175, low 13, total 14</title></rect>
-<rect x="165.9" y="321.1" width="26.0" height="0.9" fill="#f85149" opacity="0.35"/>
-<line x1="228.1" x2="228.1" y1="196.4" y2="251.7" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="215.1" y="196.4" width="26.0" height="55.3" fill="#3fb950"><title>week of 2026-09-18: open 39, close 248, high 248, low 39, total 248</title></rect>
-<rect x="215.1" y="305.3" width="26.0" height="16.7" fill="#3fb950" opacity="0.35"/>
-<line x1="277.3" x2="277.3" y1="118.1" y2="198.8" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="264.3" y="118.1" width="26.0" height="80.7" fill="#3fb950"><title>week of 2026-09-25: open 239, close 544, high 544, low 239, total 544</title></rect>
-<rect x="264.3" y="285.4" width="26.0" height="36.6" fill="#3fb950" opacity="0.35"/>
-<line x1="326.5" x2="326.5" y1="80.5" y2="144.8" stroke="#f85149" stroke-width="1.5"/>
-<rect x="313.5" y="110.1" width="26.0" height="10.1" fill="#f85149"><title>week of 2026-10-02: open 574, close 536, high 686, low 443, total 536</title></rect>
-<rect x="313.5" y="285.9" width="26.0" height="36.1" fill="#f85149" opacity="0.35"/>
-<line x1="375.6" x2="375.6" y1="113.1" y2="226.3" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="362.6" y="113.1" width="26.0" height="19.6" fill="#3fb950"><title>week of 2026-10-09: open 489, close 563, high 563, low 135, total 563</title></rect>
-<rect x="362.6" y="284.1" width="26.0" height="37.9" fill="#3fb950" opacity="0.35"/>
-<line x1="424.8" x2="424.8" y1="108.6" y2="255.7" stroke="#f85149" stroke-width="1.5"/>
-<rect x="411.8" y="108.6" width="26.0" height="147.1" fill="#f85149"><title>week of 2026-10-16: open 580, close 24, high 580, low 24, total 24</title></rect>
-<rect x="411.8" y="320.4" width="26.0" height="1.6" fill="#f85149" opacity="0.35"/>
-<line x1="474.0" x2="474.0" y1="223.4" y2="258.8" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="461.0" y="223.4" width="26.0" height="35.4" fill="#3fb950"><title>week of 2026-10-23: open 12, close 146, high 146, low 12, total 146</title></rect>
-<rect x="461.0" y="312.2" width="26.0" height="9.8" fill="#3fb950" opacity="0.35"/>
-<line x1="523.2" x2="523.2" y1="218.3" y2="236.1" stroke="#f85149" stroke-width="1.5"/>
-<rect x="510.2" y="219.7" width="26.0" height="16.4" fill="#f85149"><title>week of 2026-10-30: open 160, close 98, high 165, low 98, total 98</title></rect>
-<rect x="510.2" y="315.4" width="26.0" height="6.6" fill="#f85149" opacity="0.35"/>
-<line x1="572.4" x2="572.4" y1="240.0" y2="257.2" stroke="#f85149" stroke-width="1.5"/>
-<rect x="559.4" y="240.0" width="26.0" height="17.2" fill="#f85149"><title>week of 2026-11-06: open 83, close 18, high 83, low 18, total 18</title></rect>
-<rect x="559.4" y="320.8" width="26.0" height="1.2" fill="#f85149" opacity="0.35"/>
-<line x1="621.5" x2="621.5" y1="143.0" y2="257.8" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="608.5" y="143.0" width="26.0" height="114.8" fill="#3fb950"><title>week of 2026-11-13: open 16, close 450, high 450, low 16, total 450</title></rect>
-<rect x="608.5" y="291.7" width="26.0" height="30.3" fill="#3fb950" opacity="0.35"/>
-<line x1="670.7" x2="670.7" y1="142.4" y2="227.3" stroke="#f85149" stroke-width="1.5"/>
-<rect x="657.7" y="142.4" width="26.0" height="84.9" fill="#f85149"><title>week of 2026-11-20: open 452, close 131, high 452, low 131, total 131</title></rect>
-<rect x="657.7" y="313.2" width="26.0" height="8.8" fill="#f85149" opacity="0.35"/>
-<line x1="719.9" x2="719.9" y1="215.4" y2="228.4" stroke="#f85149" stroke-width="1.5"/>
-<rect x="706.9" y="215.4" width="26.0" height="13.0" fill="#f85149"><title>week of 2026-11-27: open 176, close 127, high 176, low 127, total 127</title></rect>
-<rect x="706.9" y="313.4" width="26.0" height="8.6" fill="#f85149" opacity="0.35"/>
-<line x1="769.1" x2="769.1" y1="157.2" y2="228.4" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="756.1" y="157.2" width="26.0" height="71.2" fill="#3fb950"><title>week of 2026-12-04: open 127, close 396, high 396, low 127, total 396</title></rect>
-<rect x="756.1" y="295.3" width="26.0" height="26.7" fill="#3fb950" opacity="0.35"/>
-<line x1="818.2" x2="818.2" y1="151.9" y2="234.2" stroke="#f85149" stroke-width="1.5"/>
-<rect x="805.2" y="155.4" width="26.0" height="78.8" fill="#f85149"><title>week of 2026-12-11: open 403, close 105, high 416, low 105, total 105</title></rect>
-<rect x="805.2" y="314.9" width="26.0" height="7.1" fill="#f85149" opacity="0.35"/>
-<line x1="867.4" x2="867.4" y1="104.9" y2="251.9" stroke="#3fb950" stroke-width="1.5"/>
-<rect x="854.4" y="104.9" width="26.0" height="140.2" fill="#3fb950"><title>week of 2026-12-18: open 64, close 594, high 594, low 38, total 594</title></rect>
-<rect x="854.4" y="282.0" width="26.0" height="40.0" fill="#3fb950" opacity="0.35"/>
-<polyline fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="5 4" points="80.6,166.5 129.8,185.7 178.9,209.9 228.1,206.5 277.3,194.4 326.5,173.2 375.6,136.9 424.8,151.7 474.0,178.1 523.2,207.0 572.4,243.1 621.5,214.9 670.7,215.9 719.9,214.0 769.1,189.0 818.2,211.8 867.4,181.2"/>
-<text x="326.5" y="72.5" font-size="11" fill="#d29922" text-anchor="middle">ATH 686</text>
-<line x1="56" x2="56" y1="60" y2="262" stroke="#58a6ff" stroke-dasharray="3 3"/><text x="62" y="72" font-size="11" fill="#58a6ff">IPO · 2026-08-28</text>
+<text x="396" y="32" font-size="16" fill="#3fb950">635  ▲ +571 w/w</text>
+<text x="892" y="32" font-size="11" fill="#7d8590" text-anchor="end">WEEKLY · SINCE FIRST COMMIT · 18 WEEKS</text>
+<line x1="79.2" x2="79.2" y1="261.2" y2="262.0" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="66.2" y="261.2" width="26.0" height="1.5" fill="#3fb950"><title>week of 2026-08-22: open 0, close 3, high 3, low 0, total 3</title></rect>
+<rect x="66.2" y="321.8" width="26.0" height="0.2" fill="#3fb950" opacity="0.35"/>
+<line x1="125.7" x2="125.7" y1="156.2" y2="251.2" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="112.7" y="156.2" width="26.0" height="95.0" fill="#3fb950"><title>week of 2026-08-29: open 41, close 400, high 400, low 41, total 400</title></rect>
+<rect x="112.7" y="296.8" width="26.0" height="25.2" fill="#3fb950" opacity="0.35"/>
+<line x1="172.1" x2="172.1" y1="162.3" y2="215.7" stroke="#f85149" stroke-width="1.5"/>
+<rect x="159.1" y="162.3" width="26.0" height="53.4" fill="#f85149"><title>week of 2026-09-05: open 377, close 175, high 377, low 175, total 175</title></rect>
+<rect x="159.1" y="311.0" width="26.0" height="11.0" fill="#f85149" opacity="0.35"/>
+<line x1="218.6" x2="218.6" y1="219.4" y2="258.6" stroke="#f85149" stroke-width="1.5"/>
+<rect x="205.6" y="219.4" width="26.0" height="32.3" fill="#f85149"><title>week of 2026-09-12: open 161, close 39, high 161, low 13, total 39</title></rect>
+<rect x="205.6" y="319.5" width="26.0" height="2.5" fill="#f85149" opacity="0.35"/>
+<line x1="265.0" x2="265.0" y1="196.4" y2="243.7" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="252.0" y="198.8" width="26.0" height="45.0" fill="#3fb950"><title>week of 2026-09-19: open 69, close 239, high 248, low 69, total 239</title></rect>
+<rect x="252.0" y="306.9" width="26.0" height="15.1" fill="#3fb950" opacity="0.35"/>
+<line x1="311.4" x2="311.4" y1="110.1" y2="183.2" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="298.4" y="110.1" width="26.0" height="62.2" fill="#3fb950"><title>week of 2026-09-26: open 339, close 574, high 574, low 298, total 574</title></rect>
+<rect x="298.4" y="285.8" width="26.0" height="36.2" fill="#3fb950" opacity="0.35"/>
+<line x1="357.9" x2="357.9" y1="80.5" y2="144.8" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="344.9" y="132.6" width="26.0" height="12.2" fill="#3fb950"><title>week of 2026-10-03: open 443, close 489, high 686, low 443, total 489</title></rect>
+<rect x="344.9" y="291.2" width="26.0" height="30.8" fill="#3fb950" opacity="0.35"/>
+<line x1="404.3" x2="404.3" y1="108.6" y2="226.3" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="391.3" y="108.6" width="26.0" height="22.5" fill="#3fb950"><title>week of 2026-10-10: open 495, close 580, high 580, low 135, total 580</title></rect>
+<rect x="391.3" y="285.5" width="26.0" height="36.5" fill="#3fb950" opacity="0.35"/>
+<line x1="450.8" x2="450.8" y1="109.9" y2="258.8" stroke="#f85149" stroke-width="1.5"/>
+<rect x="437.8" y="109.9" width="26.0" height="148.9" fill="#f85149"><title>week of 2026-10-17: open 575, close 12, high 575, low 12, total 12</title></rect>
+<rect x="437.8" y="321.2" width="26.0" height="0.8" fill="#f85149" opacity="0.35"/>
+<line x1="497.2" x2="497.2" y1="219.7" y2="257.2" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="484.2" y="219.7" width="26.0" height="37.6" fill="#3fb950"><title>week of 2026-10-24: open 18, close 160, high 160, low 18, total 160</title></rect>
+<rect x="484.2" y="311.9" width="26.0" height="10.1" fill="#3fb950" opacity="0.35"/>
+<line x1="543.7" x2="543.7" y1="218.3" y2="240.0" stroke="#f85149" stroke-width="1.5"/>
+<rect x="530.7" y="221.5" width="26.0" height="18.5" fill="#f85149"><title>week of 2026-10-31: open 153, close 83, high 165, low 83, total 83</title></rect>
+<rect x="530.7" y="316.8" width="26.0" height="5.2" fill="#f85149" opacity="0.35"/>
+<line x1="590.1" x2="590.1" y1="240.0" y2="257.8" stroke="#f85149" stroke-width="1.5"/>
+<rect x="577.1" y="240.0" width="26.0" height="17.7" fill="#f85149"><title>week of 2026-11-07: open 83, close 16, high 83, low 16, total 16</title></rect>
+<rect x="577.1" y="321.0" width="26.0" height="1.0" fill="#f85149" opacity="0.35"/>
+<line x1="636.6" x2="636.6" y1="142.4" y2="243.7" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="623.6" y="142.4" width="26.0" height="101.3" fill="#3fb950"><title>week of 2026-11-14: open 69, close 452, high 452, low 69, total 452</title></rect>
+<rect x="623.6" y="293.5" width="26.0" height="28.5" fill="#3fb950" opacity="0.35"/>
+<line x1="683.0" x2="683.0" y1="147.2" y2="227.3" stroke="#f85149" stroke-width="1.5"/>
+<rect x="670.0" y="147.2" width="26.0" height="68.3" fill="#f85149"><title>week of 2026-11-21: open 434, close 176, high 434, low 131, total 176</title></rect>
+<rect x="670.0" y="310.9" width="26.0" height="11.1" fill="#f85149" opacity="0.35"/>
+<line x1="729.4" x2="729.4" y1="218.6" y2="228.4" stroke="#f85149" stroke-width="1.5"/>
+<rect x="716.4" y="218.6" width="26.0" height="9.8" fill="#f85149"><title>week of 2026-11-28: open 164, close 127, high 164, low 127, total 127</title></rect>
+<rect x="716.4" y="314.0" width="26.0" height="8.0" fill="#f85149" opacity="0.35"/>
+<line x1="775.9" x2="775.9" y1="155.4" y2="225.8" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="762.9" y="155.4" width="26.0" height="70.4" fill="#3fb950"><title>week of 2026-12-05: open 137, close 403, high 403, low 137, total 403</title></rect>
+<rect x="762.9" y="296.6" width="26.0" height="25.4" fill="#3fb950" opacity="0.35"/>
+<line x1="822.3" x2="822.3" y1="151.9" y2="245.1" stroke="#f85149" stroke-width="1.5"/>
+<rect x="809.3" y="151.9" width="26.0" height="93.1" fill="#f85149"><title>week of 2026-12-12: open 416, close 64, high 416, low 64, total 64</title></rect>
+<rect x="809.3" y="318.0" width="26.0" height="4.0" fill="#f85149" opacity="0.35"/>
+<line x1="868.8" x2="868.8" y1="94.0" y2="251.9" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="855.8" y="94.0" width="26.0" height="157.9" fill="#3fb950"><title>week of 2026-12-19: open 38, close 635, high 635, low 38, total 635</title></rect>
+<rect x="855.8" y="282.0" width="26.0" height="40.0" fill="#3fb950" opacity="0.35"/>
+<polyline fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="5 4" points="79.2,261.2 125.7,208.7 172.1,211.0 218.6,221.2 265.0,205.6 311.4,194.1 357.9,173.3 404.3,137.5 450.8,152.5 497.2,179.9 543.7,206.8 590.1,244.1 636.6,215.0 683.0,213.9 729.4,211.0 775.9,185.4 822.3,211.1 868.8,180.7"/>
+<text x="357.9" y="72.5" font-size="11" fill="#d29922" text-anchor="middle">ATH 686</text>
+<line x1="56" x2="56" y1="60" y2="262" stroke="#58a6ff" stroke-dasharray="3 3"/><text x="62" y="72" font-size="11" fill="#58a6ff">IPO · 2026-08-22</text>
 <text x="56" y="340" font-size="10" fill="#7d8590">price = contributions in trailing 7 days · dashed line = 4-week average · bars = weekly volume</text>
-<text x="892" y="340" font-size="10" fill="#7d8590" text-anchor="end">2026-12-18</text></svg>
+<text x="892" y="340" font-size="10" fill="#7d8590" text-anchor="end">2026-12-19</text></svg>
